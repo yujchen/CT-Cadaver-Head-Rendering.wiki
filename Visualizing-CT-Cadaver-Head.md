@@ -23,7 +23,7 @@ This is my program for volume and slice rendering.
     After compilation is complete, an executive file called "ct_head.out" will
     be created. Run this program to start.
 
-    Windows: Copy the entire git bundle and open this solution in visual studio. Build and run. 
+    Windows:Copy the entire git bundle and open this solution in visual studio. Build and run. 
   
 2)Controls and Features
   -Press 'd' to toggle between slice rendering or volume rendering.
@@ -38,7 +38,7 @@ This is my program for volume and slice rendering.
 
 
 Acknowledgement:
-1.Data taken on the General Electric CT Scanner and provided courtesy of North Carolina Memorial Hospital. 
+1. Data taken on the General Electric CT Scanner and provided courtesy of North Carolina Memorial Hospital. 
 Source: http://old.siggraph.org/education/materials/vol-viz/volume_visualization_data_sets.htm
 
 2. Professor Nelson Max at UC Davis for guidance
