@@ -1,18 +1,10 @@
 Hello!
 
-This is my project for visualizing the 3D sampled data set of a CT study of a cadaver head. Program is written in C. 
+This is my project for visualizing the 3D sampled data set of a CT study of a cadaver head. Program is written in C. There are two modes of visualization: volume and slice rendering.
 
 ![](http://i.imgur.com/Ia8ifEj.gif)
 
 Instructions for how to use:
-
-Scientific Visualization-CT-Cadaver Head
-
-Student Name: Yu-Jui Chen
-Email:        yujuich@gmail.com
-Date:         March 6, 2017
-
-This is my program for volume and slice rendering.
 
 1)Compilation:  
   -Linux: A Makefile is included. Simply type "make" to compile the code. Below is the
