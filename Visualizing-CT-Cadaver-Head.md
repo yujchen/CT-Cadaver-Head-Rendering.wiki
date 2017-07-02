@@ -15,7 +15,7 @@ Date:         March 6, 2017
 This is my program for volume and slice rendering.
 
 1)Compilation:
-    Linux: A Makefile is included. Simply type "make" to compile the code. Below is the
+Linux: A Makefile is included. Simply type "make" to compile the code. Below is the
     list of all the necessary files for compilation.
       - ct_head.cpp
       - CThead
@@ -23,7 +23,7 @@ This is my program for volume and slice rendering.
     After compilation is complete, an executive file called "ct_head.out" will
     be created. Run this program to start.
 
-    Windows:Copy the entire git bundle and open this solution in visual studio. Build and run. 
+Windows:Copy the entire git bundle and open this solution in visual studio. Build and run. 
   
 2)Controls and Features
   -Press 'd' to toggle between slice rendering or volume rendering.
