@@ -17,9 +17,9 @@ This is my program for volume and slice rendering.
 1)Compilation:  
   -Linux: A Makefile is included. Simply type "make" to compile the code. Below is the
     list of all the necessary files for compilation.
-    - ct_head.cpp
-    - CThead
-    - Makefile
+1.     - ct_head.cpp
+2.     - CThead
+3.     - Makefile
     After compilation is complete, an executive file called "ct_head.out" will
     be created. Run this program to start.
 
